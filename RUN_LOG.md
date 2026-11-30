@@ -1,5 +1,6 @@
 # run log
 
+2026-11-30 14:20 utc | outbox poster | opened https://github.com/NousResearch/hermes-agent/pull/161901;linked #161901 on issue #145545;pr waiting: 5 open, github allows 5
 2026-11-30 utc | new-contribution | no new fix: open pr cap reached, 5 open, and outbox still has 5 unopened pr lines, nothing pushed
 2026-11-29 21:10 utc | pr-upkeep | 5 open prs (151364 134907 134756 132418 116068), nothing changed since the earlier 11-29 run (updated_at on all five unchanged, no new reviews, comments, ci, merges or closes), nothing pushed or queued, 5 pr lines still stuck in outbox
 2026-11-29 21:10 utc | pr-upkeep | pile-up: 5 open, close candidates listed in report
