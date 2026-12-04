@@ -1,5 +1,7 @@
 # run log
 
+2026-12-04 21:10 utc | pr-upkeep | 5 open prs (161901 151364 134907 134756 116068), updated_at unchanged since last run, no new reviews or ci, no merges or closes, nothing pushed or queued, 4 pr lines still stuck in outbox
+2026-12-04 21:10 utc | pr-upkeep | pile-up: 5 open, close candidates listed in report
 2026-12-04 10:05 utc | new-contribution | no new fix: open pr cap reached, 5 open, and outbox still has 4 unopened pr lines, nothing pushed
 2026-12-03 utc | new-contribution | no new fix: open pr cap reached, 5 open (161901 151364 134907 134756 116068), outbox still has 4 unopened pr lines, nothing pushed
 2026-12-02 utc | new-contribution | no new fix: open pr cap reached, 5 open, and outbox still has 4 unopened pr lines, nothing pushed
