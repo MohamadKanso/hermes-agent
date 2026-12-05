@@ -1,5 +1,6 @@
 # run log
 
+2026-12-05 21:33 utc | outbox poster | pr waiting: 5 open, github allows 5;commented on #164539
 2026-12-05 21:10 utc | pr-upkeep | 164539 got two review comments (board passthrough, hostname drift), pushed eb04f068ff with both fixes and tests, queued a comment, 134907 was closed by teknium1 as superseded by #164386, other 4 prs unchanged, 3 pr lines still stuck in outbox
 2026-12-05 21:10 utc | pr-upkeep | pile-up: 5 open, close candidates listed in report
 2026-12-05 10:59 utc | outbox poster | opened https://github.com/NousResearch/hermes-agent/pull/164539;linked #164539 on issue #145820;pr waiting: 5 open, github allows 5
