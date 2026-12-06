@@ -1,5 +1,7 @@
 # run log
 
+2026-12-06 09:10 utc | pr-upkeep | 5 open prs, only change is strzhao confirming both follow-ups on 164539 at eb04f068, no new asks, others unchanged, nothing pushed or queued, 3 pr lines still stuck in outbox
+2026-12-06 09:10 utc | pr-upkeep | pile-up: 5 open, close candidates listed in report
 2026-12-05 21:33 utc | outbox poster | pr waiting: 5 open, github allows 5;commented on #164539
 2026-12-05 21:10 utc | pr-upkeep | 164539 got two review comments (board passthrough, hostname drift), pushed eb04f068ff with both fixes and tests, queued a comment, 134907 was closed by teknium1 as superseded by #164386, other 4 prs unchanged, 3 pr lines still stuck in outbox
 2026-12-05 21:10 utc | pr-upkeep | pile-up: 5 open, close candidates listed in report
