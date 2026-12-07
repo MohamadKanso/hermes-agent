@@ -1,5 +1,7 @@
 # run log
 
+2026-12-07 21:10 utc | pr-upkeep | 5 open prs, only change is kvnloo source check comment on 151364 (wiring looks clean, no ask), nothing pushed or queued, 3 pr lines still stuck in outbox
+2026-12-07 21:10 utc | pr-upkeep | pile-up: 5 open, close candidates listed in report
 2026-12-07 10:05 utc | new-contribution | open pr cap reached, 5 open, also 3 pr lines still unopened in outbox, nothing started
 2026-12-07 09:15 utc | pr-upkeep | 5 open prs (164539 161901 151364 134756 116068), updated_at unchanged since last run apart from the already seen strzhao comment on 164539, no new reviews or ci asks, no merges or closes, nothing pushed or queued, 3 pr lines still stuck in outbox
 2026-12-07 09:15 utc | pr-upkeep | pile-up: 5 open, close candidates listed in report
