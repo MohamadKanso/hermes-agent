@@ -1,5 +1,6 @@
 # run log
 
+2026-12-08 22:00 utc | new-contribution | 2 pr lines still unopened in outbox so no new fix started, 4 open prs, dropped 146435 entry (main now pops dependency-groups in `_project_member_metadata`), 147781 conflicted in `hermes_bootstrap.py` (new `unbootable_launch_exit_code`), merged main and pushed 78e6cea3e4, 21 tests in test_runtime_selection pass, 146059 merges clean, issues still open and unclaimed
 2026-12-08 21:00 utc | pr-upkeep | 134756 was closed unmerged by teknium1 at 07:07 utc today, 151364 had merge conflicts in `tui_gateway/agent_factory.py` (new user_device_sidecar scope), merged main and pushed 596ce8ba53, 18 tests pass, others unchanged, 3 pr lines still stuck in outbox
 2026-12-08 21:00 utc | pr-upkeep | pile-up: 4 open, slot free
 2026-12-07 21:10 utc | pr-upkeep | 5 open prs, only change is kvnloo source check comment on 151364 (wiring looks clean, no ask), nothing pushed or queued, 3 pr lines still stuck in outbox
