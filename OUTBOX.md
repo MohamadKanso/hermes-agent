@@ -8,5 +8,4 @@ One per line, exactly one of:
 - `pr | <branch> | <issue number or -> | <pr title>` (body in `bodies/<branch with / replaced by __>.md`)
 The poster removes a line once it is done.
 
-pr | fix/146059-numbered-env-resave | #146059 | fix(credentials): lift suppression when a removed numbered env key is saved again
 pr | fix/147781-bootstrap-failure-context | #147781 | fix(bootstrap): name the failing startup step and stop blaming dependencies for cwd errors
