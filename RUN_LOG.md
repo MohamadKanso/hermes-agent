@@ -1,5 +1,7 @@
 # run log
 
+2026-12-08 21:00 utc | pr-upkeep | 134756 was closed unmerged by teknium1 at 07:07 utc today, 151364 had merge conflicts in `tui_gateway/agent_factory.py` (new user_device_sidecar scope), merged main and pushed 596ce8ba53, 18 tests pass, others unchanged, 3 pr lines still stuck in outbox
+2026-12-08 21:00 utc | pr-upkeep | pile-up: 4 open, slot free
 2026-12-07 21:10 utc | pr-upkeep | 5 open prs, only change is kvnloo source check comment on 151364 (wiring looks clean, no ask), nothing pushed or queued, 3 pr lines still stuck in outbox
 2026-12-07 21:10 utc | pr-upkeep | pile-up: 5 open, close candidates listed in report
 2026-12-07 10:05 utc | new-contribution | open pr cap reached, 5 open, also 3 pr lines still unopened in outbox, nothing started
