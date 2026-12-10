@@ -1,5 +1,6 @@
 # run log
 
+2026-12-10 10:05 utc | new-contribution | open pr cap reached, 5 open, no new fix started
 2026-12-09 10:05 utc | new-contribution | open pr cap reached, 5 open, no new fix started
 2026-12-08 10:30 utc | outbox poster | opened https://github.com/NousResearch/hermes-agent/pull/166119;linked #166119 on issue #146059;pr waiting: 5 open, github allows 5
 2026-12-08 22:00 utc | new-contribution | 2 pr lines still unopened in outbox so no new fix started, 4 open prs, dropped 146435 entry (main now pops dependency-groups in `_project_member_metadata`), 147781 conflicted in `hermes_bootstrap.py` (new `unbootable_launch_exit_code`), merged main and pushed 78e6cea3e4, 21 tests in test_runtime_selection pass, 146059 merges clean, issues still open and unclaimed
