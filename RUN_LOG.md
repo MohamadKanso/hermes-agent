@@ -1,5 +1,7 @@
 # run log
 
+2026-12-11 09:10 utc | pr-upkeep | 5 open, no new reviews or change requests, all mergeable and waiting on maintainer approval, issues still open, nothing to fix or queue (116068 is a narrowed follow-up so not closed)
+2026-12-11 09:10 utc | pr-upkeep | pile-up: 5 open, close candidates listed in report
 2026-12-10 10:05 utc | new-contribution | open pr cap reached, 5 open, no new fix started
 2026-12-09 10:05 utc | new-contribution | open pr cap reached, 5 open, no new fix started
 2026-12-08 10:30 utc | outbox poster | opened https://github.com/NousResearch/hermes-agent/pull/166119;linked #166119 on issue #146059;pr waiting: 5 open, github allows 5
