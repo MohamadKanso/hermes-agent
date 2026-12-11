@@ -1,5 +1,7 @@
 # run log
 
+2026-12-11 21:10 utc | pr-upkeep | 5 open prs (166119 164539 161901 151364 116068), updated_at unchanged since last run, all mergeable, no new reviews or ci asks, no merges or closes, nothing pushed or queued, 1 pr line still in outbox
+2026-12-11 21:10 utc | pr-upkeep | pile-up: 5 open, close candidates listed in report
 2026-12-11 10:04 utc | new-contribution | open pr cap reached, 5 open, no new fix started
 2026-12-11 09:10 utc | pr-upkeep | 5 open, no new reviews or change requests, all mergeable and waiting on maintainer approval, issues still open, nothing to fix or queue (116068 is a narrowed follow-up so not closed)
 2026-12-11 09:10 utc | pr-upkeep | pile-up: 5 open, close candidates listed in report
