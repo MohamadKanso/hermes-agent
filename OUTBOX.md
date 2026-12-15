@@ -9,4 +9,3 @@ One per line, exactly one of:
 The poster removes a line once it is done.
 
 pr | fix/147781-bootstrap-failure-context | #147781 | fix(bootstrap): name the failing startup step and stop blaming dependencies for cwd errors
-close | 116068 | closing this one, #116820 already landed the aq key fix on main and the issue it came from was closed as a duplicate of #115306
