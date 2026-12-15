@@ -115,6 +115,21 @@ Prompts support `{dot.notation}` for accessing nested payload fields:
 
 If no prompt is specified, the full JSON payload is dumped into the agent prompt.
 
+## Slash Commands in Webhook Prompts
+
+Chat slash subcommands (`/goal`, `/review`, `/reload skills`) are
+interactive-session constructs, not webhook actions. Webhook events disable
+gateway control (`allow_gateway_control=False`), so a rendered prompt beginning
+with `/` is passed to the agent as literal text; it is not parsed as a gateway
+command. Do not expect chat slash commands to run from a webhook prompt.
+
+- For skill attachment, use the route's `skills:` field rather than a leading
+  `/skill-name` in the prompt. The webhook route applies skills directly.
+- Route settings provide specific event-driven controls: `filters` select which
+  events proceed, `coalesce` combines rapid events for one entity, `cron_job`
+  triggers an existing cron job, and `deliver_only` sends the rendered prompt
+  without starting an agent run.
+
 ## Common Patterns
 
 ### GitHub: new issues
