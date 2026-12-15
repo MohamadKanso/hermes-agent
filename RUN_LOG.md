@@ -1,5 +1,7 @@
 # run log
 
+2026-12-15 09:20 utc | pr-upkeep | 5 open prs surveyed, 116068 is dead (issue 116053 closed as duplicate of 115306, fixed by merged 116820) so close queued, the other 4 mergeable and waiting on maintainers, latest comments on 161901 and 164539 are approvals with no asks, no code pushed
+2026-12-15 09:20 utc | pr-upkeep | pile-up: 5 open, close candidates listed in report
 2026-12-14 21:10 utc | pr-upkeep | survey blocked, github mcp tools missing and the gh reads were denied by the permission classifier, nothing checked or queued, 5 open prs as of the first search (166119 164539 161901 151364 116068)
 2026-12-14 10:05 utc | new-contribution | open pr cap reached, 5 open, and 1 unopened pr entry already queued, no new fix started
 2026-12-13 10:05 utc | new-contribution | open pr cap reached, 5 open, and 1 unopened pr entry already queued, no new fix started
