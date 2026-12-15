@@ -1,5 +1,6 @@
 # run log
 
+2026-12-15 10:18 utc | outbox poster | opened https://github.com/NousResearch/hermes-agent/pull/170385;linked #170385 on issue #147781
 2026-12-15 09:18 utc | outbox poster | pr waiting: 5 open, github allows 5;closed #116068
 2026-12-15 09:20 utc | pr-upkeep | 5 open prs surveyed, 116068 is dead (issue 116053 closed as duplicate of 115306, fixed by merged 116820) so close queued, the other 4 mergeable and waiting on maintainers, latest comments on 161901 and 164539 are approvals with no asks, no code pushed
 2026-12-15 09:20 utc | pr-upkeep | pile-up: 5 open, close candidates listed in report
