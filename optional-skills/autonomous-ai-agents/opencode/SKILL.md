@@ -131,9 +131,20 @@ terminal(command="opencode -s ses_abc123", workdir="~/project", background=true,
 | `--format json` | Machine-readable output/events |
 | `--file <path>` / `-f` | Attach file(s) to the message |
 | `--thinking` | Show model thinking blocks |
-| `--variant <level>` | Reasoning effort (high, max, minimal) |
 | `--title <name>` | Name the session |
-| `--attach <url>` | Connect to a running opencode server |
+
+`opencode run` flags vary by release. Check `opencode --version` and
+`opencode run --help` for the flags supported by your installed version, and confirm that your
+chosen model supports the variant. In the tested OpenCode 1.1.53 release, use
+`--variant <level>` and `--attach <url>`; other V1 releases may differ. In the tested OpenCode
+2.0.32 and 2.3.0 releases, specify a provider-supported reasoning variant in the model name with
+`--model 'provider/model#variant'`, and use `--server <url>` to connect to a running server. The
+values below are placeholders; replace each with a real model, supported variant, server URL, and
+prompt before running:
+
+```bash
+opencode run --model 'provider/model#variant' --server 'http://localhost:4096' 'your prompt'
+```
 
 ## Procedure
 
