@@ -1,5 +1,7 @@
 # run log
 
+2026-12-16 09:10 utc | pr-upkeep | nothing changed, 5 open prs (170385 166119 164539 161901 151364) all updated_at before last run, no new reviews or merges or closes, nothing pushed or queued
+2026-12-16 09:10 utc | pr-upkeep | pile-up: 5 open, close candidates listed in report
 2026-12-15 21:10 utc | pr-upkeep | 5 open prs (170385 166119 164539 161901 151364), all mergeable and blocked only on maintainer review, 170385 already got the errno fix at 12:22 and 161901 latest comment is an approval, no new asks, nothing pushed or queued
 2026-12-15 21:10 utc | pr-upkeep | pile-up: 5 open, close candidates listed in report
 2026-12-15 10:18 utc | outbox poster | opened https://github.com/NousResearch/hermes-agent/pull/170385;linked #170385 on issue #147781
