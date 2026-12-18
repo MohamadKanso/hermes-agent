@@ -1,5 +1,7 @@
 # run log
 
+2026-12-18 21:08 utc | pr-upkeep | nothing changed, 5 open prs (170385 166119 164539 161901 151364) all updated_at before last run, all mergeable and blocked only on maintainer review, nothing pushed or queued
+2026-12-18 21:08 utc | pr-upkeep | pile-up: 5 open, close candidates listed in report
 2026-12-18 10:05 utc | new-fix | open pr cap reached, 5 open (170385 166119 164539 161901 151364), nothing started
 2026-12-18 09:08 utc | pr-upkeep | nothing changed, 5 open prs (170385 166119 164539 161901 151364) all updated_at before last run, all mergeable and blocked only on maintainer review, nothing pushed or queued
 2026-12-18 09:08 utc | pr-upkeep | pile-up: 5 open, close candidates listed in report
