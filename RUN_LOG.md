@@ -1,4 +1,5 @@
 # run log
+2026-12-20 10:05 utc | new-fix | open pr cap reached, 5 open (170385 166119 164539 161901 151364), nothing started
 
 2026-12-20 09:08 utc | pr-upkeep | nothing changed, 5 open prs (170385 166119 164539 161901 151364) no new reviews, comments or commits since last run, all blocked only on maintainer review, nothing pushed or queued
 2026-12-20 09:08 utc | pr-upkeep | pile-up: 5 open, close candidates listed in report
